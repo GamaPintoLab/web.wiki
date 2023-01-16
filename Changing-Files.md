@@ -11,7 +11,7 @@ If you're unsure, it's best to stick with the GitHub file editor.
 
 ## Using the GitHub file editor
 
-This is the best way for people unfamiliar with coding environments to make small changes to the repository files. The main limitation of this approach is that you can only edit 1 file per commit.
+This is the best way for people unfamiliar with coding environments to make small changes to the repository files. The main limitation of this approach is that you can only edit 1 file per commit. You can, however, submit multiple commits per pull request, so this method does not influence the amount of times you need to submit changes.
 
 1. In your fork's repository, navigate to the file you wish to edit, and click on the pencil icon.
 2. Make the necessary changes.
