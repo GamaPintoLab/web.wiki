@@ -1,4 +1,4 @@
-Welcome to the RNASysBio-web wiki!
+Welcome to the RNASysBio-web wiki! Everyone can edit this repo! Got a tip? Click the "Edit" button above and get writing!
 
 ## Important resources
 * [Wowchemy documentation](https://wowchemy.com/docs)
