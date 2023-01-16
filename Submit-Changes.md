@@ -2,7 +2,6 @@ This is a colaboratory project which follows the "Fork and pull model". You shou
 
 The jist of this workflow is that you will [fork the repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo), make the necessary changes in your version of the repository, and then, submit a [pull request](https://docs.github.com/en/pull-requests). If you already know how to do all this, go right ahead! If you don't, read up on the linked documentation and follow these steps:
 
-Follow these steps to submit changes:
 1. [Fork the repository](https://github.com/GamaPintoLab/web/fork)
 2. Make the changes necessary.
 3. Open your fork's page, and click the "Contribute" button on the box over the files, then click "Open pull request".
