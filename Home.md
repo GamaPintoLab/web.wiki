@@ -6,3 +6,4 @@ Welcome to the RNASysBio-web wiki!
 
 ## Things that you may want to do
 * [[Edit your profile | Researcher Profiles]]
+* [[Submit changes | Submit Changes]]
