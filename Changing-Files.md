@@ -1,5 +1,5 @@
 There's multiple ways to edit the files after you've forked the repository. They can be divided into two broad categories:
-* Online editing
+* [Online editing](#Online-editing)
 * Offline editing
 
 ## Online editing
